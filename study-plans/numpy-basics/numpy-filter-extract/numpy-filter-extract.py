@@ -6,4 +6,4 @@ def filter_and_extract(data: list, row_start: int, row_stop: int, threshold: flo
     """
     arr = np.asarray(data, dtype=np.float64)
     rows = arr[row_start:row_stop]
-    return rows[np.where(rows > threshold)].flatten()
+    return rows[rows > threshold].flatten()
