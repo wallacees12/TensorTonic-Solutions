@@ -7,4 +7,4 @@ def expected_value_discrete(x: list, p: list) -> float:
     # Write code here
     x = np.asarray(x, dtype=np.float64)
     p = np.asarray(p, dtype=np.float64)
-    return np.sum(x * p)
+    return np.dot(x,p)
